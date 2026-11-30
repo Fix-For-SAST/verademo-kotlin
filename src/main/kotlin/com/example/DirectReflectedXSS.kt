@@ -6,3 +6,4 @@ class DirectReflectedXSS {
         response.writer.println(request.getParameter("input"))
     }
 }
+
